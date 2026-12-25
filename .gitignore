@@ -1,0 +1,46 @@
+# Environment files (never commit secrets)
+.env
+**/.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python / Django
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Node.js / React
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Local SQLite data files and backups
+data/*.db
+data/*.db-shm
+data/*.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Legacy Node.js prototype (kept locally, excluded from Git)
+/src/
+/public/
+/tests/
+/package.json
