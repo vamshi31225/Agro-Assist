@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://YOUR_RENDER_SERVICE_URL/api/:path*"
+      "destination": "https://agro-assist-backend.onrender.com/api/:path*"
     },
     {
       "source": "/((?!api/).*)",
